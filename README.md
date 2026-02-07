@@ -1,6 +1,25 @@
+This library is responsible for organizing and linking all successfully uploaded prototypes.
+
+prototypes/
+│
+├── README.md
+├── index.md
+├── cs-education/
+│     ├── ai-code-tutor.md
+│     └── auto-grader.md
+│
+├── ai-literacy/
+│     ├── prompt-coach.md
+│     └── bias-visualizer.md
+│
+└── classroom-analytics/
+      └── engagement-dashboard.md
+
+
 This repository is used to maintain all prototype assets within the organization. 
 Please describe each prototype asset according to the following format.
 
+```sh
 # Prototype Name
 
 ## Problem Addressed
@@ -26,3 +45,4 @@ Guide
 
 ## Ethics & Privacy
 Compliance notes
+```
