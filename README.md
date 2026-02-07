@@ -1,5 +1,6 @@
 This library is responsible for organizing and linking all successfully uploaded prototypes.
 
+```sh
 prototypes/
 │
 ├── README.md
@@ -14,7 +15,7 @@ prototypes/
 │
 └── classroom-analytics/
       └── engagement-dashboard.md
-
+```
 
 This repository is used to maintain all prototype assets within the organization. 
 Please describe each prototype asset according to the following format.
